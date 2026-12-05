@@ -31,7 +31,7 @@ namespace secret {
     * TODO: describe your function here
     * @param value describe value here, eg: 5
     */
-    //% block
+    //% block="compute fib with $value"
     export function fib(value: number): number {
         return value <= 1 ? value : fib(value - 1) + fib(value - 2);
     }
