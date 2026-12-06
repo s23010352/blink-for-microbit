@@ -10,7 +10,8 @@
         "main.ts",
         "README.md",
         "Custom2.ts",
-        "main.py"
+        "main.py",
+        "tutorial-info-cache.json"
     ],
     "testFiles": [
         "test.ts"
